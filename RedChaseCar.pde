@@ -8,7 +8,7 @@ class RedChaseCar {
   boolean stuck = false;
   int cooldown = 0;
 
-  //set the starting position, car size and speed
+  //constructor: set the starting position, car size and speed
   RedChaseCar(float startX, float startY) {
     pos = new PVector(startX, startY);
     vel = new PVector(0, 0);
