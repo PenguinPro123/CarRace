@@ -7,7 +7,7 @@ class PlayerCar {
   float topSpeed;
   boolean stuck = false;
 
-  //set the starting position, car size and speed
+  //constructor: set the starting position, car size and speed
   PlayerCar(float startX, float startY) {
     pos = new PVector(startX, startY);
     vel = new PVector(0, 0);
