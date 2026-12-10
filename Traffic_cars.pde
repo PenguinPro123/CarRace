@@ -5,7 +5,7 @@ class TrafficCar {
   float speed;
   color carColor;
 
-  //set the starting position, car size and speed
+  //constructor: set the starting position, car size and speed
   TrafficCar(float startX, float startY, color c) {
     pos = new PVector(startX, startY);
     carWidth = 36;
